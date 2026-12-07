@@ -29,3 +29,11 @@ Retail shop billing, inventory management, Walk-in & Saved Customer Pay-Later tr
 ```bash
 npm test
 ```
+
+## Deploying on Netlify
+The `/api/*` routes run as a Netlify Function (`netlify/functions/api.js`). Set these in the site's environment variables, scoped to Functions:
+
+- `SUPABASE_URL`: your project URL (`https://your-project-id.supabase.co`)
+- `SUPABASE_SERVICE_ROLE_KEY`: the Secret key (`sb_secret_...` or the legacy `service_role` key), **not** the publishable key
+
+Environment variable changes only take effect after a new deploy.
